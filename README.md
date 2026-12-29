@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة magicmoon للغة APL
 
 مكتبة moon للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `moon`.
